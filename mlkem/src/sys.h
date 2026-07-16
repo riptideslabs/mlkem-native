@@ -212,7 +212,7 @@
  * branches in our code.
  */
 #if defined(MLK_SYS_X86_64)
-#if defined(__CET__)
+#if defined(__CET__) && !defined(MLK_CONFIG_NO_CET_HEADER)
 #include <cet.h>
 #define MLK_CET_ENDBR _CET_ENDBR
 #else
